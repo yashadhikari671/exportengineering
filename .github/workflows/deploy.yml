@@ -1,0 +1,60 @@
+name: Deploy Expert Engineering to Ubuntu
+
+# Trigger on push to master branch
+on:
+  push:
+    branches:
+      - master
+
+# Never run two deployments at the same time
+concurrency:
+  group: deploy-expertengineering
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Setup .NET 8
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: 8.0.x
+
+    - name: Restore dependencies
+      run: dotnet restore
+
+    - name: Build
+      run: dotnet build --configuration Release --no-restore
+
+    - name: Publish
+      run: dotnet publish -c Release -r linux-x64 --self-contained false -o ./out
+
+    # Uploads to a temporary folder, which is emptied before each upload
+    - name: Copy files to server
+      uses: appleboy/scp-action@v0.1.4
+      with:
+        host: ${{ secrets.SERVER_IP }}
+        username: ${{ secrets.SERVER_USER }}
+        key: ${{ secrets.SSH_PRIVATE_KEY }}
+        source: "out/*"
+        target: "/tmp/expertengineering-deploy"
+        rm: true
+
+    - name: Restart service on server
+      uses: appleboy/ssh-action@v0.1.5
+      with:
+        host: ${{ secrets.SERVER_IP }}
+        username: ${{ secrets.SERVER_USER }}
+        key: ${{ secrets.SSH_PRIVATE_KEY }}
+        script: |
+          set -e
+          sudo systemctl stop expertengineering
+          sudo cp -r /tmp/expertengineering-deploy/out/. /var/www/expertengineering/
+          sudo systemctl start expertengineering
+          # Fails the deployment if the app does not respond
+          curl -fsS -o /dev/null --retry 10 --retry-delay 2 --retry-connrefused http://127.0.0.1:5050
+          sudo systemctl status expertengineering --no-pager
