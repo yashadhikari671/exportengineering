@@ -1,0 +1,179 @@
+@{
+    ViewData["Title"] = "Services | Expert Engineering Solution";
+    ViewData["Description"] = "Property valuation, architectural design, structural analysis, DPRs, geotechnical and environmental assessments by Expert Engineering Solution.";
+}
+
+@await Html.PartialAsync("_PageHero", new PageHeroModel {
+    Title = "Our Services",
+    Subtitle = "Comprehensive engineering consulting solutions tailored to your project requirements.",
+    Image = "~/images/services-hero.png",
+    ImageAlt = "Engineering consulting services"
+})
+
+<section class="section">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">What We Offer</span>
+      <h2>Professional Engineering Solutions</h2>
+      <p>From initial assessments to detailed project implementation, we provide comprehensive engineering consulting services.</p>
+    </div>
+    <div class="grid grid--3">
+      
+      <article id="property-valuation" class="service-card fade-up">
+        <div class="thumb"><img src="~/images/residential-1.png" alt="Property Valuation"></div>
+        <div class="body">
+          <div class="icon-circle soft"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line></svg></div>
+          <h3>Property Valuation</h3>
+          <p style="color:var(--ink-700);margin-bottom:14px;">Professional property assessment and valuation services for accurate market analysis and investment decisions.</p>
+          <ul class="check-list">
+            <li>Market value assessment</li><li>Investment analysis</li><li>Insurance valuation</li><li>Legal compliance reports</li>
+          </ul>
+          <a asp-controller="Home" asp-action="Contact" class="btn btn--outline btn--block" style="margin-top:18px;">Learn More <partial name="_ArrowIcon" model="18" /></a>
+        </div>
+      </article>
+      <article id="architectural-design" class="service-card fade-up">
+        <div class="thumb"><img src="~/images/commercial-1.png" alt="Architectural Design"></div>
+        <div class="body">
+          <div class="icon-circle soft"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><path d="M9 22v-4h6v4"></path></svg></div>
+          <h3>Architectural Design</h3>
+          <p style="color:var(--ink-700);margin-bottom:14px;">Innovative architectural design solutions that balance functionality, aesthetics, and sustainability.</p>
+          <ul class="check-list">
+            <li>Conceptual design</li><li>3D modeling and visualization</li><li>Building code compliance</li><li>Sustainable design practices</li>
+          </ul>
+          <a asp-controller="Home" asp-action="Contact" class="btn btn--outline btn--block" style="margin-top:18px;">Learn More <partial name="_ArrowIcon" model="18" /></a>
+        </div>
+      </article>
+      <article id="structural-analysis-design" class="service-card fade-up">
+        <div class="thumb"><img src="~/images/industrial-1.png" alt="Structural Analysis &amp; Design"></div>
+        <div class="body">
+          <div class="icon-circle soft"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4 8 4v14M9 9h6M9 13h6M9 17h6"></path></svg></div>
+          <h3>Structural Analysis &amp; Design</h3>
+          <p style="color:var(--ink-700);margin-bottom:14px;">Advanced structural engineering services ensuring safety, efficiency, and code compliance for all projects.</p>
+          <ul class="check-list">
+            <li>Load analysis and calculations</li><li>Seismic design</li><li>Foundation design</li><li>Structural health assessment</li>
+          </ul>
+          <a asp-controller="Home" asp-action="Contact" class="btn btn--outline btn--block" style="margin-top:18px;">Learn More <partial name="_ArrowIcon" model="18" /></a>
+        </div>
+      </article>
+      <article id="detailed-project-reports-dpr" class="service-card fade-up">
+        <div class="thumb"><img src="~/images/project-3.png" alt="Detailed Project Reports (DPR)"></div>
+        <div class="body">
+          <div class="icon-circle soft"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div>
+          <h3>Detailed Project Reports (DPR)</h3>
+          <p style="color:var(--ink-700);margin-bottom:14px;">Comprehensive project documentation and feasibility studies for informed decision-making.</p>
+          <ul class="check-list">
+            <li>Technical specifications</li><li>Cost estimation</li><li>Timeline planning</li><li>Risk assessment</li>
+          </ul>
+          <a asp-controller="Home" asp-action="Contact" class="btn btn--outline btn--block" style="margin-top:18px;">Learn More <partial name="_ArrowIcon" model="18" /></a>
+        </div>
+      </article>
+      <article id="geotechnical-analysis" class="service-card fade-up">
+        <div class="thumb"><img src="~/images/process.png" alt="Geotechnical Analysis"></div>
+        <div class="body">
+          <div class="icon-circle soft"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"></path><path d="M14 7h7v7"></path></svg></div>
+          <h3>Geotechnical Analysis</h3>
+          <p style="color:var(--ink-700);margin-bottom:14px;">Soil and foundation analysis to ensure stable and safe construction on any terrain.</p>
+          <ul class="check-list">
+            <li>Soil investigation</li><li>Foundation recommendations</li><li>Slope stability analysis</li><li>Ground improvement solutions</li>
+          </ul>
+          <a asp-controller="Home" asp-action="Contact" class="btn btn--outline btn--block" style="margin-top:18px;">Learn More <partial name="_ArrowIcon" model="18" /></a>
+        </div>
+      </article>
+      <article id="environmental-assessment" class="service-card fade-up">
+        <div class="thumb"><img src="~/images/residential-2.png" alt="Environmental Assessment"></div>
+        <div class="body">
+          <div class="icon-circle soft"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6"></path></svg></div>
+          <h3>Environmental Assessment</h3>
+          <p style="color:var(--ink-700);margin-bottom:14px;">Comprehensive environmental impact assessments and initial environmental examinations.</p>
+          <ul class="check-list">
+            <li>Environmental impact assessment</li><li>Initial environmental examination</li><li>Compliance monitoring</li><li>Mitigation strategies</li>
+          </ul>
+          <a asp-controller="Home" asp-action="Contact" class="btn btn--outline btn--block" style="margin-top:18px;">Learn More <partial name="_ArrowIcon" model="18" /></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Our Process</span>
+      <h2>How We Work</h2>
+      <p>Our systematic approach ensures accurate results and client satisfaction at every stage.</p>
+    </div>
+    <div class="timeline">
+      
+        <div class="timeline-step fade-up">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3 style="font-size:1.15rem;margin-bottom:8px;">Initial Consultation</h3>
+            <p style="color:var(--ink-700);font-size:0.95rem;">We begin with a thorough consultation to understand your project requirements, objectives, and constraints.</p>
+          </div>
+        </div>
+        <div class="timeline-step fade-up">
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3 style="font-size:1.15rem;margin-bottom:8px;">Site Assessment</h3>
+            <p style="color:var(--ink-700);font-size:0.95rem;">Our team conducts detailed site surveys and assessments to gather all necessary data for analysis.</p>
+          </div>
+        </div>
+        <div class="timeline-step fade-up">
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3 style="font-size:1.15rem;margin-bottom:8px;">Analysis &amp; Design</h3>
+            <p style="color:var(--ink-700);font-size:0.95rem;">We perform comprehensive analysis and develop detailed designs using industry-standard software and methodologies.</p>
+          </div>
+        </div>
+        <div class="timeline-step fade-up">
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <h3 style="font-size:1.15rem;margin-bottom:8px;">Report Preparation</h3>
+            <p style="color:var(--ink-700);font-size:0.95rem;">Detailed reports are prepared with findings, recommendations, and technical specifications.</p>
+          </div>
+        </div>
+        <div class="timeline-step fade-up">
+          <div class="step-card">
+            <div class="step-num">5</div>
+            <h3 style="font-size:1.15rem;margin-bottom:8px;">Review &amp; Approval</h3>
+            <p style="color:var(--ink-700);font-size:0.95rem;">We work with you to review all deliverables and ensure they meet your requirements and regulatory standards.</p>
+          </div>
+        </div>
+        <div class="timeline-step fade-up">
+          <div class="step-card">
+            <div class="step-num">6</div>
+            <h3 style="font-size:1.15rem;margin-bottom:8px;">Implementation Support</h3>
+            <p style="color:var(--ink-700);font-size:0.95rem;">Ongoing support during project implementation to ensure successful execution of our recommendations.</p>
+          </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section">
+  <div class="container">
+    <div class="two-col">
+      <div class="media-frame fade-up"><img src="~/images/quality.png" alt="Engineering quality"></div>
+      <div class="fade-up">
+        <span class="eyebrow">Why Choose Us</span>
+        <h2 class="mt-12" style="font-size:clamp(1.75rem,3.2vw,2.4rem);margin-bottom:16px;">The Expert Engineering Advantage</h2>
+        <p style="color:var(--ink-700);margin-bottom:18px;">When you choose Expert Engineering Solution, you're choosing a partner committed to engineering excellence, innovation, and your project's success.</p>
+        <ul class="check-list">
+          <li><div><strong style="display:block;color:var(--ink-900);">Expert Team</strong>Our team of licensed engineers brings decades of combined experience across all engineering disciplines.</div></li>
+          <li><div><strong style="display:block;color:var(--ink-900);">Advanced Technology</strong>We use the latest software and analytical tools to ensure accurate and efficient project delivery.</div></li>
+          <li><div><strong style="display:block;color:var(--ink-900);">Regulatory Compliance</strong>Deep understanding of local and international codes and standards ensures full compliance.</div></li>
+          <li><div><strong style="display:block;color:var(--ink-900);">Timely Delivery</strong>We pride ourselves on meeting deadlines and delivering projects on schedule.</div></li>
+          <li><div><strong style="display:block;color:var(--ink-900);">Cost-Effective Solutions</strong>Optimized designs and efficient processes help minimize project costs without compromising quality.</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+@await Html.PartialAsync("_CtaSection", new CtaSectionModel {
+    Title = "Ready to Start Your Project?",
+    Text = "Contact us today for a consultation and discover how Expert Engineering Solution can provide the engineering solutions you need.",
+    Primary = new CtaLink { Text = "Get Consultation", Action = "Contact" }
+})

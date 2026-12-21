@@ -1,0 +1,249 @@
+@{
+    ViewData["Title"] = "Portfolio | Expert Engineering Solution";
+    ViewData["Description"] = "Portfolio of engineering consulting projects: design & construction, DPRs across Nepal, and trusted valuation work for banks.";
+}
+
+@{
+    Func<object?, IHtmlContent> heroBadges = @<text><div class="hero-badges">
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect></svg>200+ Projects</span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>5+ Years Experience</span>
+      <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>Trusted by Banks</span>
+    </div></text>;
+}
+@await Html.PartialAsync("_PageHero", new PageHeroModel {
+    Title = "Our Portfolio",
+    Subtitle = "Showcasing excellence in engineering consulting across Nepal.",
+    Image = "~/images/services-hero.png",
+    ImageAlt = "Our portfolio",
+    Style = "min-height:480px;",
+    Extra = heroBadges(null)
+})
+
+<!-- Design & Construction -->
+<section class="section">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Design &amp; Construction Excellence</span>
+      <h2>Building the Future</h2>
+      <p>With over five years of dedicated experience, our team delivers innovative engineering solutions across residential and commercial sectors.</p>
+    </div>
+    <div class="two-col">
+      <div class="fade-up" style="display:flex;flex-direction:column;gap:20px;">
+        <div class="card">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px;">
+            <div class="icon-circle soft"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"></rect></svg></div>
+            <h3 style="margin:0;">Architectural Design</h3>
+          </div>
+          <p style="color:var(--ink-700);margin-bottom:12px;">Specialised residential and commercial building design within Kathmandu Valley, combining functionality with aesthetic excellence.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <span class="chip">Residential</span>
+            <span class="chip">Commercial</span>
+            <span class="chip">Kathmandu Valley</span>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px;">
+            <div class="icon-circle soft"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
+            <h3 style="margin:0;">Construction Projects</h3>
+          </div>
+          <p style="color:var(--ink-700);margin-bottom:12px;">Active residential construction projects since 2020, ensuring quality delivery and client satisfaction at every stage.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <span class="chip">Since 2020</span>
+            <span class="chip">Quality Assured</span>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up" style="display:flex;flex-direction:column;gap:20px;">
+        <div class="media-frame" style="aspect-ratio:4/3;position:relative;">
+          <img src="~/images/residential-1.png" alt="Residential project">
+          <div style="position:absolute;inset:0;background:linear-gradient(to top, rgba(0,0,0,0.55), transparent);"></div>
+          <div style="position:absolute;left:24px;bottom:20px;color:#fff;">
+            <div style="font-weight:700;font-size:1.1rem;">Modern Residential Design</div>
+            <div style="opacity:0.9;font-size:0.95rem;">Kathmandu Valley Project</div>
+          </div>
+        </div>
+        <div class="grid grid--2" style="gap:18px;">
+          <div class="card card--center"><div class="num" style="font-size:2rem;font-weight:800;color:var(--navy);"><span data-target="50" data-suffix="+">0</span></div><div style="color:var(--ink-700);">Design Projects</div></div>
+          <div class="card card--center"><div class="num" style="font-size:2rem;font-weight:800;color:var(--green);"><span data-target="25" data-suffix="+">0</span></div><div style="color:var(--ink-700);">Constructions</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid--2" style="margin-top:36px;">
+      <div class="card fade-up">
+        <h4 style="margin-bottom:10px;">Master Planning &amp; Urban Development</h4>
+        <p style="color:var(--ink-700);margin-bottom:12px;">Comprehensive land plotting and urban development solutions that shape sustainable communities.</p>
+        <ul class="check-list"><li>Land Plotting Services</li><li>Urban Development Planning</li><li>Infrastructure Integration</li></ul>
+      </div>
+      <div class="card fade-up">
+        <h4 style="margin-bottom:10px;">Project Supervision</h4>
+        <p style="color:var(--ink-700);margin-bottom:12px;">Professional supervision ensuring quality standards and timely completion of projects.</p>
+        <ul class="check-list"><li>Quality Control</li><li>Timeline Management</li><li>Safety Compliance</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DPRs -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Detailed Project Reports</span>
+      <h2>Infrastructure Development</h2>
+      <p>Comprehensive DPRs for key infrastructure projects across Nepal, ensuring detailed planning and successful implementation of community development initiatives.</p>
+      <div style="margin-top:18px;display:inline-block;padding:10px 22px;background:linear-gradient(90deg,var(--green),var(--green-600));color:#fff;border-radius:14px;font-weight:600;">Quality is our priority — excellence is our promise.</div>
+    </div>
+
+    <div class="grid grid--3">
+      
+        <div class="project-card fade-up">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="chip chip--navy">Community Infrastructure</span>
+            <div class="icon-circle sm soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+          </div>
+          <h4 style="margin-top:14px;">Multipurpose Hall with Park</h4>
+          <div class="loc">📍 Budanilkantha Municipality</div>
+          <span class="meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> DPR Completed</span>
+        </div>
+      
+        <div class="project-card fade-up">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="chip chip--navy">Public Park</span>
+            <div class="icon-circle sm soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+          </div>
+          <h4 style="margin-top:14px;">Jestha Nagarik Park</h4>
+          <div class="loc">📍 KMC-4</div>
+          <span class="meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> DPR Completed</span>
+        </div>
+      
+        <div class="project-card fade-up">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="chip chip--navy">Water Infrastructure</span>
+            <div class="icon-circle sm soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+          </div>
+          <h4 style="margin-top:14px;">Irrigation Projects</h4>
+          <div class="loc">📍 Janakpur</div>
+          <span class="meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> DPR Completed</span>
+        </div>
+      
+        <div class="project-card fade-up">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="chip chip--navy">Water Infrastructure</span>
+            <div class="icon-circle sm soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+          </div>
+          <h4 style="margin-top:14px;">Water Supply Projects</h4>
+          <div class="loc">📍 Tikapur &amp; Terathum</div>
+          <span class="meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> DPR Completed</span>
+        </div>
+      
+        <div class="project-card fade-up">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="chip chip--navy">Public Park</span>
+            <div class="icon-circle sm soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+          </div>
+          <h4 style="margin-top:14px;">Sinamangal Park</h4>
+          <div class="loc">📍 KMC-7</div>
+          <span class="meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> DPR Completed</span>
+        </div>
+      
+        <div class="project-card fade-up">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="chip chip--navy">Sports Infrastructure</span>
+            <div class="icon-circle sm soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+          </div>
+          <h4 style="margin-top:14px;">Basketball Court</h4>
+          <div class="loc">📍 Budanilkantha Municipality</div>
+          <span class="meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> DPR Completed</span>
+        </div>
+      
+        <div class="project-card fade-up">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="chip chip--navy">Sports Infrastructure</span>
+            <div class="icon-circle sm soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+          </div>
+          <h4 style="margin-top:14px;">Football Ground</h4>
+          <div class="loc">📍 Budanilkantha Municipality</div>
+          <span class="meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> DPR Completed</span>
+        </div>
+      
+        <div class="project-card fade-up">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="chip chip--navy">Agricultural Development</span>
+            <div class="icon-circle sm soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+          </div>
+          <h4 style="margin-top:14px;">Mid-Hill Agro Masterplan</h4>
+          <div class="loc">📍 Gorkha</div>
+          <span class="meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> DPR Completed</span>
+        </div>
+      
+        <div class="project-card fade-up">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="chip chip--navy">Heritage Infrastructure</span>
+            <div class="icon-circle sm soft"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></div>
+          </div>
+          <h4 style="margin-top:14px;">Temples, Ponds &amp; Dhunge Dhara</h4>
+          <div class="loc">📍 Kathmandu Metropolitan City</div>
+          <span class="meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> DPR Completed</span>
+        </div>
+      
+    </div>
+
+    <div class="text-center mt-40 fade-up">
+      <div class="card" style="display:inline-flex;gap:48px;padding:24px 36px;">
+        <div><div style="font-size:1.8rem;font-weight:800;color:var(--green);"><span data-target="9" data-suffix="+">0</span></div><div style="color:var(--ink-700);font-size:0.9rem;">DPR Projects</div></div>
+        <div><div style="font-size:1.8rem;font-weight:800;color:var(--navy);"><span data-target="5" data-suffix="+">0</span></div><div style="color:var(--ink-700);font-size:0.9rem;">Municipalities</div></div>
+        <div><div style="font-size:1.8rem;font-weight:800;color:var(--ink-900);"><span data-target="100" data-suffix="%">0</span></div><div style="color:var(--ink-700);font-size:0.9rem;">Success Rate</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUATION / CLIENTS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Professional Valuation</span>
+      <h2>Trusted Financial Partnerships</h2>
+      <p>A Property Valuation Report certifies property value and serves as loan collateral. We conduct land, building, and fixed-asset valuations for individuals and financial institutions across Nepal.</p>
+    </div>
+
+    <div class="grid grid--2">
+      <div class="fade-up" style="background:#fff;border-radius:var(--radius-xl);overflow:hidden;border:1px solid var(--ink-100);">
+        <div style="background:linear-gradient(135deg,var(--green),var(--green-600));padding:28px;color:#fff;text-align:center;">
+          <div class="icon-circle" style="background:rgba(255,255,255,0.2);margin:0 auto 12px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg></div>
+          <h3 style="color:#fff;">Current Partners</h3>
+          <p style="opacity:0.9;font-size:0.95rem;">Active banking relationships</p>
+        </div>
+        <div style="padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:18px;">
+          <div class="client-card"><div class="logo"><img src="~/images/nmb-bank.png" alt="NMB Bank logo"></div><div class="name">NMB Bank</div></div><div class="client-card"><div class="logo"><img src="~/images/global.webp" alt="Global IME Bank logo"></div><div class="name">Global IME Bank</div></div><div class="client-card"><div class="logo"><img src="~/images/kumaribank.jpg" alt="Kumari Bank logo"></div><div class="name">Kumari Bank</div></div><div class="client-card"><div class="logo"><img src="~/images/machapuchre.jpg" alt="Machhapuchhre Bank logo"></div><div class="name">Machhapuchhre Bank</div></div>
+        </div>
+      </div>
+      <div class="fade-up" style="background:#fff;border-radius:var(--radius-xl);overflow:hidden;border:1px solid var(--ink-100);">
+        <div style="background:linear-gradient(135deg,var(--navy),var(--navy-700));padding:28px;color:#fff;text-align:center;">
+          <div class="icon-circle" style="background:rgba(255,255,255,0.2);margin:0 auto 12px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg></div>
+          <h3 style="color:#fff;">Previous Partners</h3>
+          <p style="opacity:0.9;font-size:0.95rem;">Established banking relationships</p>
+        </div>
+        <div style="padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:18px;">
+          <div class="client-card"><div class="logo"><img src="~/images/nic-asia.jpg" alt="NIC Asia Bank logo"></div><div class="name">NIC Asia Bank</div></div><div class="client-card"><div class="logo"><img src="~/images/civil.png" alt="Civil Bank logo"></div><div class="name">Civil Bank</div></div><div class="client-card"><div class="logo"><img src="~/images/bangla-bank.jpg" alt="Nepal Bangladesh Bank logo"></div><div class="name">Nepal Bangladesh Bank</div></div><div class="client-card"><div class="logo"><img src="~/images/nabil-bank.png" alt="Nabil Bank logo"></div><div class="name">Nabil Bank</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-40 fade-up">
+      <div class="card" style="display:inline-flex;gap:48px;padding:24px 36px;flex-wrap:wrap;justify-content:center;">
+        <div><div style="font-size:1.8rem;font-weight:800;color:var(--navy);"><span data-target="8" data-suffix="+">0</span></div><div style="color:var(--ink-700);font-size:0.9rem;">Banking Partners</div></div>
+        <div><div style="font-size:1.8rem;font-weight:800;color:var(--green);"><span data-target="5" data-suffix="+">0</span></div><div style="color:var(--ink-700);font-size:0.9rem;">Years Experience</div></div>
+        <div><div style="font-size:1.8rem;font-weight:800;color:var(--ink-900);"><span data-target="500" data-suffix="+">0</span></div><div style="color:var(--ink-700);font-size:0.9rem;">Valuations Done</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+@await Html.PartialAsync("_CtaSection", new CtaSectionModel {
+    Title = "Ready to Start Your Project?",
+    Text = "Let us bring our expertise and proven track record to your next engineering project.",
+    Primary = new CtaLink { Text = "Get Free Consultation", Action = "Contact" },
+    Secondary = new CtaLink { Text = "Meet Our Team", Action = "Team" },
+    BackgroundImage = "~/images/hero-1.png"
+})

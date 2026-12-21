@@ -1,0 +1,180 @@
+@{
+    ViewData["Title"] = "Expert Engineering Solution | Engineering Excellence";
+    ViewData["Description"] = "Expert Engineering Solution — engineering consulting in Nepal: property valuation, structural design, DPRs, geotechnical & environmental assessment.";
+}
+
+<!-- HERO -->
+<section class="hero">
+  <div class="bg" data-hero-slider="">
+    <div class="hero-slide is-active"><img src="~/images/hero-1.png" alt="Engineering consulting background"></div>
+    <div class="hero-slide"><img src="~/images/hero-2.png" alt="Engineering project"></div>
+    <div class="hero-slide"><img src="~/images/hero-3.png" alt="Engineering project"></div>
+    <div class="hero-slide"><img src="~/images/hero-4.png" alt="Engineering project"></div>
+  </div>
+  <div class="scrim"></div>
+  <div class="content">
+    <span class="chip" style="background:rgba(13,160,78,0.18);color:#fff;border:1px solid rgba(255,255,255,0.2);">Engineering Consulting · Since 2020</span>
+    <h1 class="mt-12">Engineering <span class="accent">Excellence</span><br>for Every Project</h1>
+    <p>Comprehensive engineering consulting services including property valuation, structural design, environmental assessments, and feasibility studies.</p>
+    <div class="cta">
+      <a asp-controller="Home" asp-action="Services" class="btn btn--primary btn--lg">Our Services
+        <partial name="_ArrowIcon" model="18" />
+      </a>
+      <a asp-controller="Home" asp-action="Portfolio" class="btn btn--ghost-light btn--lg">View Portfolio
+        <partial name="_ArrowIcon" model="18" />
+      </a>
+    </div>
+    <div style="margin-top:30px;">
+      <div class="dot-bar" role="tablist" aria-label="Hero slides">
+        <button class="is-active" aria-label="Slide 1"></button>
+        <button aria-label="Slide 2"></button>
+        <button aria-label="Slide 3"></button>
+        <button aria-label="Slide 4"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES OVERVIEW -->
+<section class="section">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Our Expertise</span>
+      <h2>Comprehensive Engineering Solutions</h2>
+      <p>From initial feasibility studies to detailed project reports, we provide end-to-end engineering consulting services.</p>
+    </div>
+    <div class="grid grid--3">
+      <div class="card card--soft card--center fade-up">
+        <div class="icon-circle lg">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="18"></line><path d="M16 10h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M12 14h.01"></path><path d="M8 14h.01"></path><path d="M12 18h.01"></path><path d="M8 18h.01"></path></svg>
+        </div>
+        <h3>Property Valuation</h3>
+        <p>Professional property assessment and valuation services for residential, commercial, and industrial properties.</p>
+      </div>
+      <div class="card card--soft card--center fade-up">
+        <div class="icon-circle lg">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg>
+        </div>
+        <h3>Structural Design</h3>
+        <p>Advanced structural analysis and design services ensuring safety, efficiency, and code compliance.</p>
+      </div>
+      <div class="card card--soft card--center fade-up">
+        <div class="icon-circle lg">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+        </div>
+        <h3>Environmental Assessment</h3>
+        <p>Comprehensive environmental impact assessments and initial environmental examinations.</p>
+      </div>
+    </div>
+    <div class="text-center mt-40">
+      <a asp-controller="Home" asp-action="Services" class="btn btn--outline btn--lg">View All Services
+        <partial name="_ArrowIcon" model="18" />
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ASSOCIATIONS -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head fade-up" style="margin-bottom:32px;">
+      <h2 style="font-size:1.75rem;">Our Associations</h2>
+      <p>We are proud to partner with industry leaders and trusted financial institutions across Nepal.</p>
+    </div>
+    <div class="logo-slider">
+      <div class="logo-track">
+        <img src="~/images/nmb-bank.png" alt="NMB Bank">
+        <img src="~/images/global.webp" alt="Global IME Bank">
+        <img src="~/images/kumaribank.jpg" alt="Kumari Bank">
+        <img src="~/images/machapuchre.jpg" alt="Machhapuchhre Bank">
+        <img src="~/images/nic-asia.jpg" alt="NIC Asia Bank">
+        <img src="~/images/civil.png" alt="Civil Bank">
+        <img src="~/images/bangla-bank.jpg" alt="Nepal Bangladesh Bank">
+        <img src="~/images/nabil-bank.png" alt="Nabil Bank">
+        <!-- duplicate for seamless loop -->
+        <img src="~/images/nmb-bank.png" alt="">
+        <img src="~/images/global.webp" alt="">
+        <img src="~/images/kumaribank.jpg" alt="">
+        <img src="~/images/machapuchre.jpg" alt="">
+        <img src="~/images/nic-asia.jpg" alt="">
+        <img src="~/images/civil.png" alt="">
+        <img src="~/images/bangla-bank.jpg" alt="">
+        <img src="~/images/nabil-bank.png" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section class="section">
+  <div class="container">
+    <div class="grid grid--2" style="max-width:980px;margin:0 auto;">
+      <div class="card fade-up" style="background:var(--bg-soft);">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px;">
+          <div class="icon-circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></div>
+          <h3 style="margin:0;">Our Mission</h3>
+        </div>
+        <p style="margin-bottom:18px;color:var(--ink-700);">To provide innovative and sustainable engineering solutions that exceed client expectations while contributing to the development of resilient infrastructure and communities.</p>
+        <ul class="check-list">
+          <li>Delivering accurate and reliable engineering assessments and solutions</li>
+          <li>Ensuring compliance with industry standards and regulatory requirements</li>
+          <li>Promoting sustainable and environmentally responsible engineering practices</li>
+        </ul>
+      </div>
+      <div class="card fade-up" style="background:var(--bg-soft);">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px;">
+          <div class="icon-circle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></div>
+          <h3 style="margin:0;">Our Vision</h3>
+        </div>
+        <p style="margin-bottom:18px;color:var(--ink-700);">To be the leading engineering consulting firm recognized for technical excellence, innovation, and commitment to sustainable development.</p>
+        <ul class="check-list">
+          <li>Setting industry benchmarks for quality and innovation in engineering consulting</li>
+          <li>Building long-term partnerships with clients and stakeholders based on trust and excellence</li>
+          <li>Contributing to sustainable infrastructure development and environmental stewardship</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section section--green">
+  <div class="container">
+    <div class="stats-strip">
+      <div class="stat fade-up"><div class="num"><span data-target="200" data-suffix="+">0+</span></div><div class="label">Projects Completed</div></div>
+      <div class="stat fade-up"><div class="num"><span data-target="5" data-suffix="+">0+</span></div><div class="label">Years Experience</div></div>
+      <div class="stat fade-up"><div class="num"><span data-target="10" data-suffix="+">0+</span></div><div class="label">Expert Engineers</div></div>
+      <div class="stat fade-up"><div class="num"><span data-target="95" data-suffix="%">0%</span></div><div class="label">Client Satisfaction</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM PREVIEW (newly added) -->
+<section class="section">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Our Team</span>
+      <h2>The People Behind the Work</h2>
+      <p>A team of licensed engineers, advisors, and specialists who bring decades of combined experience to every project.</p>
+    </div>
+    <div class="grid grid--4">
+      @foreach (var member in TeamData.Preview(4))
+      {
+        <partial name="_TeamCard" model="member" />
+      }
+    </div>
+    <div class="text-center mt-40">
+      <a asp-controller="Home" asp-action="Team" class="btn btn--outline btn--lg">Meet the Full Team
+        <partial name="_ArrowIcon" model="18" />
+      </a>
+    </div>
+  </div>
+</section>
+
+@await Html.PartialAsync("_CtaSection", new CtaSectionModel {
+    Title = "Ready to Start Your Engineering Project?",
+    Text = "Contact us today for a consultation. Our team of expert engineers is ready to provide comprehensive solutions for your project needs.",
+    Primary = new CtaLink { Text = "Get Consultation", Action = "Contact" },
+    Secondary = new CtaLink { Text = "View Our Work", Action = "Portfolio" },
+    FadeIn = true
+})

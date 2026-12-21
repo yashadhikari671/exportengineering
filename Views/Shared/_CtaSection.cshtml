@@ -1,0 +1,20 @@
+@model CtaSectionModel
+<section class="section section--ink" style="@(Model.BackgroundImage != null ? "position:relative;overflow:hidden;" : null)">
+  @if (Model.BackgroundImage != null)
+  {
+    <div style="position:absolute;inset:0;background:url('@Url.Content(Model.BackgroundImage)') center/cover;opacity:0.1;"></div>
+  }
+  <div class="container" style="text-align:center;max-width:780px;position:relative;">
+    <div class="@(Model.FadeIn ? "fade-up" : null)">
+      <h2 style="color:#fff;font-size:clamp(1.75rem,3.6vw,2.5rem);margin-bottom:18px;">@Model.Title</h2>
+      <p style="color:rgba(255,255,255,0.78);font-size:1.1rem;margin-bottom:28px;">@Model.Text</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <a asp-controller="Home" asp-action="@Model.Primary.Action" class="btn btn--primary btn--lg">@Model.Primary.Text <partial name="_ArrowIcon" model="18" /></a>
+        @if (Model.Secondary != null)
+        {
+          <a asp-controller="Home" asp-action="@Model.Secondary.Action" class="btn btn--ghost-light btn--lg">@Model.Secondary.Text</a>
+        }
+      </div>
+    </div>
+  </div>
+</section>

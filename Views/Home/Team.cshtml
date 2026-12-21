@@ -1,0 +1,75 @@
+@{
+    ViewData["Title"] = "Our Team | Expert Engineering Solution";
+    ViewData["Description"] = "Meet the expert team of engineers and advisors behind Expert Engineering Solution.";
+}
+
+@await Html.PartialAsync("_PageHero", new PageHeroModel {
+    Title = "Our Expert Team",
+    Subtitle = "Meet the experienced professionals who bring decades of engineering expertise to every project."
+})
+
+<section class="section">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Leadership</span>
+      <h2>Meet Our Leadership</h2>
+      <p>Our experienced team of engineers, advisors, and specialists brings decades of industry expertise to every project.</p>
+    </div>
+
+    <div class="grid grid--3">
+      @foreach (var member in TeamData.Members)
+      {
+        <partial name="_TeamCard" model="member" />
+      }
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft">
+  <div class="container">
+    <div class="stats-strip" style="color:var(--ink-900);">
+      <div class="stat fade-up"><div class="num" style="color:var(--green);"><span data-target="5" data-suffix="+">0</span></div><div class="label">Team Members</div></div>
+      <div class="stat fade-up"><div class="num" style="color:var(--green);"><span data-target="3" data-suffix="">0</span></div><div class="label">Licensed Engineers</div></div>
+      <div class="stat fade-up"><div class="num" style="color:var(--green);"><span data-target="15" data-suffix="+">0</span></div><div class="label">Combined Years</div></div>
+      <div class="stat fade-up"><div class="num" style="color:var(--green);"><span data-target="100" data-suffix="%">0</span></div><div class="label">Commitment to Excellence</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Team Culture</span>
+      <h2>What Makes Us Strong</h2>
+      <p>Our team is built on collaboration, expertise, and a shared commitment to engineering excellence.</p>
+    </div>
+    <div class="grid grid--3">
+      
+        <div class="card card--soft card--center fade-up">
+          <div class="icon-circle lg"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div>
+          <h3 style="margin-top:18px;">Collaborative Approach</h3>
+          <p style="color:var(--ink-700);">We work together as a unified team, combining our diverse expertise to deliver comprehensive solutions.</p>
+        </div>
+      
+        <div class="card card--soft card--center fade-up">
+          <div class="icon-circle lg"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></div>
+          <h3 style="margin-top:18px;">Individual Excellence</h3>
+          <p style="color:var(--ink-700);">Each team member brings unique skills and experience, contributing to our collective strength.</p>
+        </div>
+      
+        <div class="card card--soft card--center fade-up">
+          <div class="icon-circle lg"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg></div>
+          <h3 style="margin-top:18px;">Continuous Growth</h3>
+          <p style="color:var(--ink-700);">We are committed to continuous learning and professional development to stay at the forefront of our field.</p>
+        </div>
+      
+    </div>
+  </div>
+</section>
+
+@await Html.PartialAsync("_CtaSection", new CtaSectionModel {
+    Title = "Ready to Work With Our Team?",
+    Text = "Contact us today to discuss your engineering consulting needs.",
+    Primary = new CtaLink { Text = "Contact Us", Action = "Contact" },
+    Secondary = new CtaLink { Text = "Learn About Us", Action = "About" }
+})

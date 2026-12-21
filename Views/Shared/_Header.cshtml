@@ -1,0 +1,44 @@
+@{
+    var action = ViewContext.RouteData.Values["action"]?.ToString();
+    string Active(params string[] actions) => actions.Contains(action) ? " is-active" : "";
+}
+<header class="site-header" id="site-header">
+  <div class="container nav">
+    <a class="brand" asp-controller="Home" asp-action="Index">
+      <img src="~/images/expert-logo.png" alt="Expert Engineering Solution logo">
+      <span class="brand-text">
+        <span class="name">Expert Engineering Solution</span>
+        <span class="tag">Engineering Excellence</span>
+      </span>
+    </a>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a class="nav-link@(Active("Index"))" asp-controller="Home" asp-action="Index">Home</a></li>
+        <li><a class="nav-link@(Active("Services"))" asp-controller="Home" asp-action="Services">Services</a></li>
+        <li class="dropdown">
+          <a class="nav-link@(Active("About", "Chairman", "Team"))" asp-controller="Home" asp-action="About">About
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="dropdown-menu">
+            <a class="@(Active("About").Trim())" asp-controller="Home" asp-action="About">Overview</a>
+            <a class="@(Active("Chairman").Trim())" asp-controller="Home" asp-action="Chairman">Message from Chairman</a>
+            <a class="@(Active("Team").Trim())" asp-controller="Home" asp-action="Team">Team</a>
+          </div>
+        </li>
+        <li><a class="nav-link@(Active("Portfolio"))" asp-controller="Home" asp-action="Portfolio">Portfolio</a></li>
+        <li><a class="nav-link@(Active("Contact"))" asp-controller="Home" asp-action="Contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <a asp-controller="Home" asp-action="Contact" class="btn btn--primary">
+        Get Consultation
+        <partial name="_ArrowIcon" model="16" />
+      </a>
+      <button class="menu-btn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </div>
+</header>

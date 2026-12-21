@@ -1,0 +1,29 @@
+@{
+    var action = ViewContext.RouteData.Values["action"]?.ToString();
+    string? Active(string a) => a == action ? "is-active" : null;
+}
+<div class="mobile-drawer" role="dialog" aria-label="Site menu">
+  <div class="scrim"></div>
+  <div class="panel">
+    <header>
+      <a class="brand" asp-controller="Home" asp-action="Index">
+        <img src="~/images/expert-logo.png" alt="">
+        <span class="brand-text"><span class="name" style="font-size:0.95rem;">EES</span></span>
+      </a>
+      <button data-close="" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </header>
+    <a class="@Active("Index")" asp-controller="Home" asp-action="Index">Home</a>
+    <a class="@Active("Services")" asp-controller="Home" asp-action="Services">Services</a>
+    <div class="group-label">About</div>
+    <div class="sub">
+      <a class="@Active("About")" asp-controller="Home" asp-action="About">Overview</a>
+      <a class="@Active("Chairman")" asp-controller="Home" asp-action="Chairman">Message from Chairman</a>
+      <a class="@Active("Team")" asp-controller="Home" asp-action="Team">Team</a>
+    </div>
+    <a class="@Active("Portfolio")" asp-controller="Home" asp-action="Portfolio">Portfolio</a>
+    <a class="@Active("Contact")" asp-controller="Home" asp-action="Contact">Contact</a>
+    <a asp-controller="Home" asp-action="Contact" class="btn btn--primary btn--block" data-close="">Get Consultation</a>
+  </div>
+</div>

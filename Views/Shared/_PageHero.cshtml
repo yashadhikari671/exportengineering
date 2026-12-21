@@ -1,0 +1,13 @@
+@model PageHeroModel
+<section class="hero hero--page@(Model.Image == null ? " hero--soft" : "")" style="@Model.Style">
+  @if (Model.Image != null)
+  {
+    <div class="bg"><img src="@Url.Content(Model.Image)" alt="@Model.ImageAlt"></div>
+    <div class="scrim"></div>
+  }
+  <div class="content">
+    <h1>@Model.Title</h1>
+    <p>@Model.Subtitle</p>
+    @Model.Extra
+  </div>
+</section>
